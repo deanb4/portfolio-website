@@ -226,7 +226,7 @@ body{transition:background-color .3s,color .3s}
     <div class="hero-top">
       <h1 aria-label="Dean Bar Ner"><span aria-hidden="true">Dean</span><span aria-hidden="true">Bar Ner</span></h1>
       <div>
-        <p class="avail">Software engineer. Computer science at Texas State, graduating December 2026, and looking for a full-time role.</p>
+        <p class="avail">Software engineer. Computer science graduate from Texas State (December 2026), looking for a full-time role.</p>
         <div class="ctas">
           <a class="btn primary" href="#work" data-scramble>See my work</a>
           <a class="btn" href="mailto:deanb258@gmail.com" data-scramble>Email me</a>
@@ -272,6 +272,32 @@ body{transition:background-color .3s,color .3s}
     </article>
 
     <div class="plist">
+      <article class="proj">
+        <div>
+          <h3>mllib</h3>
+          <p class="kind">Machine learning library in C++ from scratch</p>
+        </div>
+        <div>
+          <p>A PyTorch-style ML library written in C++17 with no third-party ML code. A CNN built with it reaches 98.6% on MNIST and powers a live demo: draw a digit and the C++ model classifies it.</p>
+          <ul class="chips"><li>C++17</li><li>CMake</li><li>GoogleTest</li><li>FastAPI</li><li>Vite</li><li>Docker</li></ul>
+          <details>
+            <summary>How it's built</summary>
+            <ul>
+              <li>Tensors over shared storage and an autograd engine: every op records how its output was made, and backward() walks the graph from the loss to the weights.</li>
+              <li>Linear, Conv2d (im2col + matmul), Embedding and LayerNorm layers, with SGD and Adam optimizers.</li>
+              <li>130 GoogleTest tests check every op's gradient against a numerical estimate.</li>
+              <li>The demo's FastAPI server calls the C++ model as a shared library through ctypes; Dockerized and deployed on Fly.io.</li>
+              <li>Co-developed as a two-person team.</li>
+            </ul>
+          </details>
+        </div>
+        <div class="links">
+          <a class="btn primary" href="https://mllib-digits.fly.dev" target="_blank" rel="noopener" data-scramble>Open demo</a>
+          <a class="btn" href="https://github.com/deanb4/SWE-Project-ML-Library" target="_blank" rel="noopener" data-scramble>View source</a>
+          <span class="note">Server sleeps when idle; first load takes a few seconds</span>
+        </div>
+      </article>
+
       <article class="proj">
         <div>
           <h3>Virtual CPU</h3>
@@ -345,7 +371,7 @@ body{transition:background-color .3s,color .3s}
       <article class="proj">
         <div>
           <h3>Ticket Portal</h3>
-          <p class="kind">Internal tool for a working team</p>
+          <p class="kind">Internal ticketing and messaging platform</p>
         </div>
         <div>
           <p>Ticketing and team messaging in one place: assign work, track status, post weekly updates and get email alerts.</p>
@@ -381,17 +407,17 @@ body{transition:background-color .3s,color .3s}
         <h3>Software Engineer Intern</h3>
         <p class="org">OkStone Engineering, Austin, Texas</p>
         <ul>
+          <li>Sole software engineer: designed, built and deployed multiple production applications for the company and its clients.</li>
           <li>Built and deployed the Room Visualizer, an AI segmentation and depth-estimation app clients use in production.</li>
           <li>Built a full-stack AI recruiting agent with React, FastAPI and LangChain for candidate sourcing.</li>
           <li>Maintain three company websites, two on WordPress (Flywheel) and one on Shopify, shipping updates and feature requests.</li>
-          <li>Support CRM operations in HubSpot.</li>
         </ul>
       </div>
     </div>
 
     <h2 class="h2 edu">education:</h2>
     <div class="tli">
-      <div class="when">Graduating Dec 2026</div>
+      <div class="when">Dec 2026</div>
       <div>
         <h3>B.S. Computer Science, minor in Applied Mathematics</h3>
         <p class="org">Texas State University, GPA 3.92</p>
